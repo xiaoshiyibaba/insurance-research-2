@@ -1,0 +1,119 @@
+/* 简约学术风样式 */
+
+/* 基础字体 */
+:root {
+  --vp-font-family-base: 'Noto Serif SC', 'Source Han Serif SC', '思源宋体', 'PingFang SC', 'Microsoft YaHei', sans-serif;
+  --vp-font-family-mono: 'JetBrains Mono', 'Fira Code', monospace;
+}
+
+/* 标题字体 */
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Noto Serif SC', 'Source Han Serif SC', '思源宋体', serif;
+  font-weight: 600;
+}
+
+/* 链接样式 */
+a {
+  color: #1a5f7a;
+  text-decoration: none;
+}
+
+a:hover {
+  color: #2d8fb0;
+  text-decoration: underline;
+}
+
+/* 代码块 */
+.vp-doc pre {
+  background-color: #f8f9fa;
+  border-radius: 6px;
+}
+
+/* 表格样式 */
+.vp-doc table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 16px 0;
+}
+
+.vp-doc th, .vp-doc td {
+  border: 1px solid #e5e7eb;
+  padding: 10px 14px;
+  text-align: left;
+}
+
+.vp-doc th {
+  background-color: #f8f9fa;
+  font-weight: 600;
+}
+
+/* 卡片样式 */
+.vp-doc .custom-block {
+  border-radius: 8px;
+  border-left-width: 4px;
+}
+
+.vp-doc .tip {
+  border-left-color: #3b82f6;
+  background-color: #eff6ff;
+}
+
+.vp-doc .warning {
+  border-left-color: #f59e0b;
+  background-color: #fffbeb;
+}
+
+.vp-doc .danger {
+  border-left-color: #ef4444;
+  background-color: #fef2f2;
+}
+
+/* 导航栏样式 */
+.VPNav {
+  border-bottom: 1px solid #e5e7eb !important;
+}
+
+/* 侧边栏样式 */
+.VPSidebar {
+  background-color: #fafafa !important;
+}
+
+/* 首页英雄区域 */
+.hero {
+  text-align: center;
+  padding: 60px 20px;
+}
+
+.hero h1 {
+  font-size: 2.5rem;
+  margin-bottom: 20px;
+  color: #1f2937;
+}
+
+.hero p {
+  font-size: 1.2rem;
+  color: #6b7280;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+/* 目录样式 */
+.VPDocAsideOutline {
+  border-left: 1px solid #e5e7eb;
+  padding-left: 16px;
+}
+
+/* 深色模式适配 */
+.dark {
+  --vp-c-bg: #1a1a1a;
+  --vp-c-bg-alt: #242424;
+}
+
+.dark .vp-doc th, 
+.dark .vp-doc td {
+  border-color: #404040;
+}
+
+.dark .vp-doc th {
+  background-color: #2d2d2d;
+}
