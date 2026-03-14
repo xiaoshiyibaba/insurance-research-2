@@ -33,7 +33,7 @@ export default defineConfig({
             { text: 'PVFP有效业务现值', link: '/concepts/保险公司的主要险种是如何影响PVFP的' },
             { text: '分红险', link: '/concepts/分红' },
             { text: '长端利率与保险', link: '/concepts/长端利率为什么对保险重要' },
-            { text: '利差死差费差', link: '/concepts/有效业务现值PVFP&NBV的差别（死差、利差、费差）' },
+            { text: '利差死差费差', link: '/concepts/利差死差费差' },
           ]
         }
       ],
